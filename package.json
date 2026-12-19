@@ -1,0 +1,37 @@
+{
+  "name": "cloudworx-sidebar-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Integration service (backend-for-frontend) that feeds the workspace tool sidebar from mocked sizing, catalogue and pricing systems.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.build.json && node -e \"require('fs').cpSync('src/mocks/data','dist/mocks/data',{recursive:true})\"",
+    "start:prod": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "token": "tsx scripts/token.ts",
+    "demo": "tsx scripts/demo.ts",
+    "mcp": "tsx src/mcp/stdioServer.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^5.3.0",
+    "jose": "^6.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

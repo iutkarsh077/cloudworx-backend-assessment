@@ -1,0 +1,514 @@
+{
+  "version": "2026-12-18",
+  "variants": [
+    {
+      "code": "CWX-D400-R5-030",
+      "productModel": "CWX-D400",
+      "kind": "drive",
+      "name": "CWX industrial drive 30 kW, 400 V, frame R5",
+      "frame": "R5",
+      "ratedPowerKw": 30,
+      "voltageV": 400,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 250,
+        "height": 650,
+        "depth": 380
+      },
+      "weightKg": 32,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R5.",
+      "model3d": {
+        "modelId": "cwx-d-r5",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r5/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r5/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r5/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R5",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D400-R6-055",
+      "productModel": "CWX-D400",
+      "kind": "drive",
+      "name": "CWX industrial drive 55 kW, 400 V, frame R6",
+      "frame": "R6",
+      "ratedPowerKw": 55,
+      "voltageV": 400,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 300,
+        "height": 720,
+        "depth": 400
+      },
+      "weightKg": 45,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R6.",
+      "model3d": {
+        "modelId": "cwx-d-r6",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r6/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r6/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r6/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R6",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D400-R7-090",
+      "productModel": "CWX-D400",
+      "kind": "drive",
+      "name": "CWX industrial drive 90 kW, 400 V, frame R7",
+      "frame": "R7",
+      "ratedPowerKw": 90,
+      "voltageV": 400,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 300,
+        "height": 900,
+        "depth": 450
+      },
+      "weightKg": 70,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R7.",
+      "model3d": {
+        "modelId": "cwx-d-r7",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r7/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r7/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r7/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R7",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D400-R8-132",
+      "productModel": "CWX-D400",
+      "kind": "drive",
+      "name": "CWX industrial drive 132 kW, 400 V, frame R8",
+      "frame": "R8",
+      "ratedPowerKw": 132,
+      "voltageV": 400,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 400,
+        "height": 1100,
+        "depth": 480
+      },
+      "weightKg": 110,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R8.",
+      "model3d": {
+        "modelId": "cwx-d-r8",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r8/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r8/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r8/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R8",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D400-R9-200",
+      "productModel": "CWX-D400",
+      "kind": "drive",
+      "name": "CWX industrial drive 200 kW, 400 V, frame R9",
+      "frame": "R9",
+      "ratedPowerKw": 200,
+      "voltageV": 400,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 500,
+        "height": 1300,
+        "depth": 520
+      },
+      "weightKg": 160,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R9.",
+      "model3d": {
+        "modelId": "cwx-d-r9",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r9/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r9/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r9/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R9",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D690-R5-039",
+      "productModel": "CWX-D690",
+      "kind": "drive",
+      "name": "CWX industrial drive 39 kW, 690 V, frame R5",
+      "frame": "R5",
+      "ratedPowerKw": 39,
+      "voltageV": 690,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 250,
+        "height": 650,
+        "depth": 380
+      },
+      "weightKg": 32,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R5.",
+      "model3d": {
+        "modelId": "cwx-d-r5",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r5/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r5/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r5/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R5",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D690-R6-072",
+      "productModel": "CWX-D690",
+      "kind": "drive",
+      "name": "CWX industrial drive 72 kW, 690 V, frame R6",
+      "frame": "R6",
+      "ratedPowerKw": 72,
+      "voltageV": 690,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 300,
+        "height": 720,
+        "depth": 400
+      },
+      "weightKg": 45,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R6.",
+      "model3d": {
+        "modelId": "cwx-d-r6",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r6/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r6/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r6/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R6",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D690-R7-117",
+      "productModel": "CWX-D690",
+      "kind": "drive",
+      "name": "CWX industrial drive 117 kW, 690 V, frame R7",
+      "frame": "R7",
+      "ratedPowerKw": 117,
+      "voltageV": 690,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 300,
+        "height": 900,
+        "depth": 450
+      },
+      "weightKg": 70,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R7.",
+      "model3d": {
+        "modelId": "cwx-d-r7",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r7/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r7/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r7/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R7",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D690-R8-172",
+      "productModel": "CWX-D690",
+      "kind": "drive",
+      "name": "CWX industrial drive 172 kW, 690 V, frame R8",
+      "frame": "R8",
+      "ratedPowerKw": 172,
+      "voltageV": 690,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 400,
+        "height": 1100,
+        "depth": 480
+      },
+      "weightKg": 110,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R8.",
+      "model3d": {
+        "modelId": "cwx-d-r8",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r8/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r8/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r8/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R8",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-D690-R9-260",
+      "productModel": "CWX-D690",
+      "kind": "drive",
+      "name": "CWX industrial drive 260 kW, 690 V, frame R9",
+      "frame": "R9",
+      "ratedPowerKw": 260,
+      "voltageV": 690,
+      "ipRating": "IP21",
+      "options": [
+        "+E200 EMC filter",
+        "+D150 brake chopper"
+      ],
+      "dimensionsMm": {
+        "width": 500,
+        "height": 1300,
+        "depth": 520
+      },
+      "weightKg": 160,
+      "description": "Wall or cabinet mounted drive for pumps and fans. Frame R9.",
+      "model3d": {
+        "modelId": "cwx-d-r9",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-d-r9/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-d-r9/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-d-r9/lod2.glb"
+        }
+      },
+      "bomComponents": [
+        {
+          "code": "CWX-EMC-R9",
+          "quantity": 1
+        },
+        {
+          "code": "CWX-PANEL-ASSIST",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "CWX-EMC-R5",
+      "productModel": "CWX-EMC",
+      "kind": "accessory",
+      "name": "EMC filter for frame R5",
+      "frame": "R5",
+      "description": "Category C2 EMC filter.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-EMC-R6",
+      "productModel": "CWX-EMC",
+      "kind": "accessory",
+      "name": "EMC filter for frame R6",
+      "frame": "R6",
+      "description": "Category C2 EMC filter.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-EMC-R7",
+      "productModel": "CWX-EMC",
+      "kind": "accessory",
+      "name": "EMC filter for frame R7",
+      "frame": "R7",
+      "description": "Category C2 EMC filter.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-EMC-R8",
+      "productModel": "CWX-EMC",
+      "kind": "accessory",
+      "name": "EMC filter for frame R8",
+      "frame": "R8",
+      "description": "Category C2 EMC filter.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-EMC-R9",
+      "productModel": "CWX-EMC",
+      "kind": "accessory",
+      "name": "EMC filter for frame R9",
+      "frame": "R9",
+      "description": "Category C2 EMC filter.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-PANEL-ASSIST",
+      "productModel": "CWX-PANEL",
+      "kind": "accessory",
+      "name": "Assistant control panel",
+      "description": "Door-mounted control panel with Bluetooth.",
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-CAB-600",
+      "productModel": "CWX-CAB",
+      "kind": "cabinet",
+      "name": "Floor-standing cabinet 600 mm",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "width": 600,
+        "height": 2000,
+        "depth": 600
+      },
+      "description": "Steel enclosure 600 mm wide with forced ventilation.",
+      "model3d": {
+        "modelId": "cwx-cab-600",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-cab-600/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-cab-600/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-cab-600/lod2.glb"
+        }
+      },
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-CAB-800",
+      "productModel": "CWX-CAB",
+      "kind": "cabinet",
+      "name": "Floor-standing cabinet 800 mm",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "width": 800,
+        "height": 2000,
+        "depth": 600
+      },
+      "description": "Steel enclosure 800 mm wide with forced ventilation.",
+      "model3d": {
+        "modelId": "cwx-cab-800",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-cab-800/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-cab-800/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-cab-800/lod2.glb"
+        }
+      },
+      "bomComponents": []
+    },
+    {
+      "code": "CWX-CAB-1000",
+      "productModel": "CWX-CAB",
+      "kind": "cabinet",
+      "name": "Floor-standing cabinet 1000 mm",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "width": 1000,
+        "height": 2000,
+        "depth": 600
+      },
+      "description": "Steel enclosure 1000 mm wide with forced ventilation.",
+      "model3d": {
+        "modelId": "cwx-cab-1000",
+        "lods": {
+          "high": "https://cdn.example.invalid/models/cwx-cab-1000/lod0.glb",
+          "medium": "https://cdn.example.invalid/models/cwx-cab-1000/lod1.glb",
+          "low": "https://cdn.example.invalid/models/cwx-cab-1000/lod2.glb"
+        }
+      },
+      "bomComponents": []
+    }
+  ]
+}

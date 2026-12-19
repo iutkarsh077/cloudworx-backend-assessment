@@ -1,0 +1,78 @@
+{
+  "CWX-D400-R5-030": {
+    "listPriceEur": 3660,
+    "leadTimeDays": 10
+  },
+  "CWX-D400-R6-055": {
+    "listPriceEur": 5210,
+    "leadTimeDays": 12
+  },
+  "CWX-D400-R7-090": {
+    "listPriceEur": 7380,
+    "leadTimeDays": 15
+  },
+  "CWX-D400-R8-132": {
+    "listPriceEur": 9984,
+    "leadTimeDays": 25
+  },
+  "CWX-D400-R9-200": {
+    "listPriceEur": 14200,
+    "leadTimeDays": 40
+  },
+  "CWX-D690-R5-039": {
+    "listPriceEur": 4218,
+    "leadTimeDays": 17
+  },
+  "CWX-D690-R6-072": {
+    "listPriceEur": 6264,
+    "leadTimeDays": 19
+  },
+  "CWX-D690-R7-117": {
+    "listPriceEur": 9054,
+    "leadTimeDays": 22
+  },
+  "CWX-D690-R8-172": {
+    "listPriceEur": 12464,
+    "leadTimeDays": 32
+  },
+  "CWX-D690-R9-260": {
+    "listPriceEur": 17920,
+    "leadTimeDays": 47
+  },
+  "CWX-EMC-R5": {
+    "listPriceEur": 270,
+    "leadTimeDays": 7
+  },
+  "CWX-EMC-R6": {
+    "listPriceEur": 370,
+    "leadTimeDays": 7
+  },
+  "CWX-EMC-R7": {
+    "listPriceEur": 510,
+    "leadTimeDays": 7
+  },
+  "CWX-EMC-R8": {
+    "listPriceEur": 678,
+    "leadTimeDays": 7
+  },
+  "CWX-EMC-R9": {
+    "listPriceEur": 950,
+    "leadTimeDays": 7
+  },
+  "CWX-PANEL-ASSIST": {
+    "listPriceEur": 240,
+    "leadTimeDays": 5
+  },
+  "CWX-CAB-600": {
+    "listPriceEur": 2600,
+    "leadTimeDays": 36
+  },
+  "CWX-CAB-800": {
+    "listPriceEur": 3000,
+    "leadTimeDays": 38
+  },
+  "CWX-CAB-1000": {
+    "listPriceEur": 3400,
+    "leadTimeDays": 40
+  }
+}
